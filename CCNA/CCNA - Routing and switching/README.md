@@ -48,3 +48,20 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 
 ---
 
+### 4. Introduction to OSPF Task
+
+**Topics Covered**
+
+- OSPF Dynamic Routing Configuration
+- OSPF Process ID 1 and Area 0
+- Router ID Configuration on All Three Routers
+- Network Statements and Wildcard Masks
+- OSPF Neighbor Adjacency and FULL State Verification
+- OSPF Cost Configuration and Path Selection
+- Routing Table Verification.
+- OSPF Database Verification
+
+**File:** `Introduction to OSPF Task.pdf`
+
+---
+
