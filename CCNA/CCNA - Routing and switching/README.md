@@ -65,3 +65,17 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 
 ---
 
+### 5. Configuring OSPF Task
+
+**Topics Covered**
+
+- Simulated complete CORE-R1 failure by powering it OFF.
+- Verified OSPF neighbour failure using show ip ospf neighbor.
+- LABA-PC successfully pinged LABB-PC through the direct ABR-A to ABR-B link.
+- SERVER-PC became unreachable during failure and reachable again after powering ON CORE-R1.
+- Verified OSPF recovery and saved the Packet Tracer file and campus_ospf_proof.txt.
+
+**File:** `Configuring OSPF Task.pdf`
+
+---
+
