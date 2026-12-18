@@ -79,3 +79,17 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 
 ---
 
+### 6. Configuring OSPF Task
+
+**Topics Covered**
+
+- Created VLAN 10 (STAFF), VLAN 20 (LAB) and VLAN 30 (SMART), and assigned the six PCs to their respective VLANs.
+- Verified VLAN membership and connectivity between PCs within the same VLAN.
+- Created VLAN 99 (PARKING), assigned all unused ports to it and administratively shut them down.
+- Tested VLAN separation by moving STAFF2 from VLAN 10 to VLAN 20 and verified ping failure.
+- Restored STAFF2 to VLAN 10, confirmed ping success and saved the switch configuration with proof files.
+
+**File:** `VLAN Concepts Task.pdf`
+
+---
+
