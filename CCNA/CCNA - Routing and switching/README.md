@@ -93,7 +93,7 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 
 ---
 
-### 7. VLAN Trunking and Access Ports 
+### 7. VLAN Trunking and Access Ports Task
 
 **Topics Covered**
 
@@ -104,6 +104,19 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 - Tested VLAN 30 removal and restoration, then saved all switch configurations.
 
 **File:** `VLAN Trunking and Access Ports Task.pdf`
+
+---
+
+### 8. Inter-VLAN Routing Task
+
+**Topics Covered**
+
+- Created VLAN 10 (OPD), VLAN 20 (LAB) and VLAN 30 (BILLING) and assigned PC ports.
+- Configured an 802.1Q trunk on SW-HOSP allowing VLANs 10, 20 and 30.
+- Configured Router-on-a-Stick on HOSP-R1 using three subinterfaces and respective gateway IPs.
+- Removed VLAN 20 temporarily, identified and fixed the trunk issue, and verified communication between all PCs.
+
+**File:** `Inter-VLAN Routing Task.pdf`
 
 ---
 
