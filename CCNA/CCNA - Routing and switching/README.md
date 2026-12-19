@@ -93,3 +93,17 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 
 ---
 
+### 7. VLAN Trunking and Access Ports 
+
+**Topics Covered**
+
+- Created VLANs 10, 20, 30 and 99 on all switches.
+- Assigned PC ports to their respective VLANs.
+- Configured trunk links with Native VLAN 99 and allowed VLANs.
+- Verified same-VLAN communication and different-VLAN ping failure.
+- Tested VLAN 30 removal and restoration, then saved all switch configurations.
+
+**File:** `VLAN Trunking and Access Ports Task.pdf`
+
+---
+
