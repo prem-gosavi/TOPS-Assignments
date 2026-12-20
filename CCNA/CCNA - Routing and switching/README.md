@@ -120,3 +120,16 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 
 ---
 
+### 9. Weekly Review and Practice Task
+
+**Topics Covered**
+
+- VLAN Configuration: Created VLANs 10 (SHIFT-A), 20 (SHIFT-B), 30 (SHIFT-C), 40 (SERVERS) and 99 (NATIVE) on both switches and assigned access ports.
+- Trunk Configuration: Configured 802.1Q trunks between SW-FLOOR1, SW-FLOOR2 and BPO-R1, allowing VLANs 10, 20, 30, 40 and 99 with Native VLAN 99.
+- Router-on-a-Stick: Configured router subinterfaces on BPO-R1 for VLANs 10, 20, 30 and 40, with Gi0/0.99 as the native VLAN without an IP address.
+- Connectivity and Failure Testing: Verified inter-VLAN communication between all six devices. During router link failure, A1 could ping A2 but not B2. Connectivity was restored after enabling the router link.
+
+**File:** `Weekly Review and Practice Task.pdf`
+
+---
+
