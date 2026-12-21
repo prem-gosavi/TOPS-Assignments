@@ -146,3 +146,16 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 
 ---
 
+### 11. Switching Basics Task
+
+**Topics Covered**
+
+- MAC Address Learning: Cleared both switches' MAC tables, pinged DEV1 to QA1 and verified dynamically learned MAC addresses.
+- MAC Table Verification: Saved the MAC address table outputs of SW-DEV and SW-QA in mac_tables.txt.
+- Frame Forwarding: Observed ARP broadcast and ICMP unicast forwarding in Simulation Mode and recorded the results in frame_forwarding_trace.txt.
+- Static MAC Configuration: Configured QA2's MAC address 00D0.BC8C.B283 as a static entry on SW-QA Fa0/2 in VLAN 1 and verified connectivity with DEV1.  
+
+**File:** `Switching Basics Task.pdf`
+
+---
+
