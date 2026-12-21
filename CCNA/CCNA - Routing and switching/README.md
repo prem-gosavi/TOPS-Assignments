@@ -133,3 +133,16 @@ This folder contains my CCNA Routing and Switching assignment completed during t
 
 ---
 
+### 10. Wireless Standard & Configuration Task
+
+**Topics Covered**
+
+- Wireless Network Setup: Created HOTEL-LOBBY and HOTEL-ROOMS wireless networks with separate SSIDs, IP addresses and DHCP settings. Connected both laptops successfully.
+- Channel Selection: Configured Channel 1 on HOTEL-LOBBY and Channel 6 on HOTEL-ROOMS to reduce wireless interference. Both laptops successfully pinged their routers.
+- Wireless Security: Secured both SSIDs using WPA2-Personal authentication and AES encryption with the lab passphrase Tops@Lab123. Both laptops reconnected successfully.
+- MAC Filtering: Enabled MAC Filtering on HOTEL-ROOMS and permitted only ROOM101-LAPTOP's MAC address. Verified that the authorised laptop could ping the router while INTRUDER-LAPTOP was denied access.
+
+**File:** `Wireless Standard & Configuration Task.pdf`
+
+---
+
